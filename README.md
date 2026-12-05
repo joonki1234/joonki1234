@@ -1,50 +1,12 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Nanum+Myeongjo&weight=700&size=30&duration=3000&pause=1500&color=80DEEA&background=0D1117&center=true&vCenter=true&width=420&height=80&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.+%EA%B9%80%EC%A4%80%EA%B8%B0%EC%9E%85%EB%8B%88%EB%8B%A4." alt="안녕하세요. 김준기입니다." />
-
-### Robotics Enthusiast&nbsp;&nbsp;·&nbsp;&nbsp;Full-Stack Developer&nbsp;&nbsp;·&nbsp;&nbsp;Team Lead
-
-<img src="assets/robot.gif" width="90" alt="pixel robot mascot" />
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-light.svg" alt="joonki@github terminal card — Robotics-driven Full-Stack Developer, Dankook University CS, DGIST SURG Lab research intern" width="100%">
+</picture>
 
 <br/>
 
-## About Me&nbsp;&nbsp;<img src="assets/robot.gif" width="28" valign="middle" />
-
-<div align="center">
-
-### 단국대학교 학부생&nbsp;&nbsp;·&nbsp;&nbsp;DGIST SURG Lab 연구 인턴&nbsp;&nbsp;·&nbsp;&nbsp;Robotics에 관심&nbsp;&nbsp;·&nbsp;&nbsp;Full-Stack Developer
-
-</div>
-
-<br/>
-
-## Tech Stack&nbsp;&nbsp;<img src="assets/robot.gif" width="28" valign="middle" />
-
-**Languages**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-
-**Frontend**
-
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
-
-**Backend**
-
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-
-**Robotics · Embedded · Game Dev**
-
-<img src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white" /> <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" /> <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" /> <img src="https://img.shields.io/badge/Photon_Engine-5A5A5A?style=for-the-badge" />
-
-**Tools**
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" />
-
-<br/>
-
-## Featured Projects&nbsp;&nbsp;<img src="assets/robot.gif" width="28" valign="middle" />
+## Featured Projects
 
 ### EST AI Challengers — 해양 ESG 금융 서비스
 **탄소 배출 기반 지속가능성 지표 설계 · 팀장 · 기획/통합**
@@ -112,7 +74,7 @@
 
 <br/>
 
-## Awards & Recognition&nbsp;&nbsp;<img src="assets/star.gif" width="26" valign="middle" />
+## Awards & Recognition
 
 | 시기 | 내용 |
 |:---:|:---|
@@ -125,8 +87,6 @@
 <br/>
 
 <div align="center">
-
-<img src="assets/heart.gif" width="36" alt="pixel heart" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Nanum+Myeongjo&weight=700&size=30&duration=3000&pause=1500&color=80DEEA&background=0D1117&center=true&vCenter=true&width=320&height=80&lines=%EA%B0%90%EC%82%AC%ED%95%A9%EB%8B%88%EB%8B%A4." alt="감사합니다." />
 
