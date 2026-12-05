@@ -11,12 +11,12 @@
 ## 👨‍💻 About Me
 
 ```text
-🎓  단국대학교 컴퓨터공학과 재학
-🔬  DGIST SURG Lab 에서 연구 인턴으로 참여 중입니다
-🤖  로보틱스(제어·임베디드) 분야에 관심이 많습니다
-💻  현재는 풀스택 웹 개발(Frontend ~ Backend)을 메인으로 하고 있습니다
-🧑‍🤝‍🧑  다수의 프로젝트에서 팀장을 맡아 시스템 설계·통합을 담당했습니다
-⚡  관심 분야 :  ROS · ESP32 · 제어 시스템 · 실시간 동기화 · AI 활용 개발
+🎓  Dankook University — B.S. Computer Science (current)
+🔬  DGIST SURG Lab — Research Intern
+🤖  Interest: Robotics (Control · Embedded Systems)
+💻  Full-Stack Developer (Frontend ~ Backend)
+🧑‍🤝‍🧑  Team Lead on multiple projects — system design & integration
+⚡  Core stack: ROS · ESP32 · Control Systems · Real-time Sync · AI-assisted Development
 ```
 
 <br/>
@@ -25,11 +25,7 @@
 
 <div align="center">
 
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=joonki1234&show_icons=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=80DEEA&icon_color=80DEEA&text_color=c9d1d9&border_radius=12" /> <img height="168" src="https://github-readme-streak-stats.herokuapp.com/?user=joonki1234&theme=transparent&hide_border=true&background=0D1117&ring=80DEEA&fire=80DEEA&currStreakLabel=80DEEA&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&border_radius=12" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joonki1234&layout=compact&theme=transparent&hide_border=true&bg_color=0D1117&title_color=80DEEA&text_color=c9d1d9&border_radius=12" />
+<img height="168" src="https://github-readme-streak-stats.herokuapp.com/?user=joonki1234&theme=transparent&hide_border=true&background=0D1117&ring=80DEEA&fire=80DEEA&currStreakLabel=80DEEA&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&border_radius=12" />
 
 </div>
 
@@ -61,81 +57,81 @@
 
 ## 🚀 Featured Projects
 
-### 🌊 EST AI Challengers — 해양 ESG 금융 서비스
-**탄소 배출 기반 지속가능성 지표 설계 · 팀장 · 기획/통합**
+### 🌊 EST AI Challengers — Marine ESG Finance Service
+**Carbon-based sustainability scoring model · Team Lead · Planning & Integration**
 `Data-driven` `ESG` `FinTech`
 
-- 어선 조업 데이터를 분석해 탄소 배출 기반 지속가능성 점수를 설계하고, 이를 대출 금리와 연동하는 금융 서비스 모델로 기획
-- 팀장 겸 기획자로서 요구사항 정의 → 지표 설계 → 팀원 역할 분담 → 최종 통합까지 프로젝트 전 과정을 리드
-- 🥉 온라인 아이디어톤 **3위 (우수상)** · 🥈 오프라인(제주) 해커톤 **2위 (최우수상)**
-- 참가자 200명+ 중 **최우수 수료생**으로 선발되어 인턴십을 제안받음
+- Analyzed fishing-vessel operation data to design a carbon-emission-based sustainability score, modeled as a financial service linking the score to loan interest rates
+- Led the project end-to-end as team lead/planner — requirements definition → metric design → role allocation → final integration
+- 🥉 Online Ideathon **3rd Place (Excellence Award)** · 🥈 Offline (Jeju) Hackathon **2nd Place (Grand Prize)**
+- Selected as **Top Graduate** among 200+ participants
 
 ---
 
-### 🕹️ AI 가상융합(XR) 경진대회 `최종 3위`
-**8인 동시 접속 협동 VR 게임 개발 · 팀장 · 실시간 동기화 설계**
-`Unity` `C#` `Photon` `AI 코딩 보조 도구`
+### 🕹️ AI XR Contest `3rd Place (Finals)`
+**8-player real-time cooperative VR game · Team Lead · Real-time sync architecture**
+`Unity` `C#` `Photon` `AI coding assistants`
 
-- 3인 팀으로 Photon 기반 실시간 멀티플레이 동기화 아키텍처 설계 및 구현
-- 전국 단위 대회 최종 결선 진출, **3위** 달성
-
----
-
-### 🚗 2027 전국 대학생 자작 미래자동차 경진대회 `참여`
-**원격 조종 소형 전기차 프로젝트 참여 · 팀장**
-`ESP32` `임베디드 제어`
-
-- 소형 전기차의 임베디드 제어 시스템 설계에 참여
+- Designed and implemented a Photon-based real-time multiplayer sync architecture as a 3-person team
+- Advanced to the national finals, placing **3rd**
 
 ---
 
-### 🤟 실시간 수어 및 표정 번역 서비스
-**컴퓨터 비전 기반 실시간 인식 서비스 · 개발 참여**
-`Computer Vision` `영상 인식`
+### 🚗 2027 Future Vehicle Contest `Participated`
+**Remote-controlled compact EV project · Team Lead**
+`ESP32` `Embedded Control`
 
-- 카메라 영상으로부터 수어 동작과 표정을 실시간으로 인식·번역하는 기능 개발에 참여
-- 음성·텍스트 없이도 소통할 수 있도록 돕는 비언어적 커뮤니케이션 지원 서비스
-- 실시간 영상 인식 파이프라인을 구현해보며 컴퓨터 비전 기술에 대한 이해를 확장
+- Contributed to the embedded control system design for a compact electric vehicle
 
 ---
 
-### 👵 창의적 SW AI 설계 경진대회 `우수상`
-**고령층 스마트폰 UX 최적화 애플리케이션 · 팀장**
+### 🤟 Real-time Sign Language & Expression Translator
+**Computer-vision-based real-time recognition service · Development contributor**
+`Computer Vision` `Video Recognition`
+
+- Helped build real-time recognition and translation of sign language gestures and facial expressions from camera footage
+- A non-verbal communication aid that works without speech or text
+- Built a real-time video recognition pipeline, deepening hands-on understanding of computer vision
+
+---
+
+### 👵 Creative SW/AI Design Contest `Excellence Award`
+**UX-optimized app for elderly users · Team Lead**
 `UX/UI` `Accessibility`
 
-- 고령층 사용자의 스마트폰 사용 패턴과 어려움을 분석해 UX 최적화 방향을 기획
-- 팀장으로서 기획부터 애플리케이션 개발까지 팀 전체를 총괄
-- 디지털 접근성(Accessibility) 문제 해결에 집중한 결과로 우수상 수상
+- Analyzed smartphone usage patterns and pain points among elderly users to define a UX optimization direction
+- Led the team as team lead, from planning through app development
+- Won the Excellence Award for its focus on digital accessibility
 
 ---
 
-### 🎮 2D RPG 게임 제작 및 배포
-**Unity 기반 2D RPG 게임 개발 · 스터디 프로젝트**
+### 🎮 2D RPG Game — Built & Published
+**Unity-based 2D RPG · Study project**
 `Unity` `Game Dev`
 
-- 스터디 형식으로 팀원들과 함께 2D RPG 게임을 기획 단계부터 구현까지 진행
-- Unity로 캐릭터 조작, 맵, 전투 시스템 등 게임의 핵심 기능을 직접 구현
-- 완성한 결과물을 GitHub에 배포해 정리
+- Designed and built a 2D RPG from concept to implementation with teammates, as a study project
+- Implemented core gameplay systems in Unity — character control, maps, and combat
+- Published the finished game on GitHub
 
 <br/>
 
-#### 📚 그 외 활동 이력
+#### 📚 Other Activities
 
-- 🏁 **AI ROOKIE 대회** — 참여
-- 🌐 **ICAC 2026** — 참여
-- 📊 **인공지능 데이터 활용대회** — 참여
+- 🏁 **AI ROOKIE Contest** — Participated
+- 🌐 **ICAC 2026** — Participated
+- 📊 **AI Data Utilization Contest** — Participated
 
 <br/>
 
 ## 🏆 Awards & Recognition
 
-| 시기 | 내용 |
+| Date | Achievement |
 |:---:|:---|
-| 2026.10 | AI 가상융합(XR) 경진대회 **최종 3위** |
-| 2026.08 | EST AI Challengers **최우수 수료생** 선발 (인턴십 제안) |
-| 2026.08 | EST AI Challengers 제주 해커톤 **최우수상** (2위 / 200명+) |
-| 2026.08 | EST AI Challengers 아이디어톤 **우수상** (3위 / 200명+) |
-| 2025.06 | 창의적 SW AI 설계 경진대회 **우수상** |
+| 2026.10 | AI XR Contest — **3rd Place (Finals)** |
+| 2026.08 | EST AI Challengers — **Top Graduate** |
+| 2026.08 | EST AI Challengers Jeju Hackathon — **2nd Place (Grand Prize)** |
+| 2026.08 | EST AI Challengers Ideathon — **3rd Place (Excellence Award)** |
+| 2025.06 | Creative SW/AI Design Contest — **Excellence Award** |
 
 <br/>
 
