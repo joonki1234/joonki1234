@@ -4,20 +4,19 @@
 
 ### 🤖 Robotics Enthusiast&nbsp;&nbsp;·&nbsp;&nbsp;💻 Full-Stack Developer&nbsp;&nbsp;·&nbsp;&nbsp;🚀 Team Lead
 
+<img src="assets/robot.gif" width="90" alt="pixel robot mascot" />
+
 </div>
 
 <br/>
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me&nbsp;&nbsp;<img src="assets/robot.gif" width="28" valign="middle" />
 
-```text
-🎓  단국대학교 컴퓨터공학과 재학
-🔬  DGIST SURG Lab 에서 연구 인턴으로 참여 중입니다
-🤖  로보틱스(제어·임베디드) 분야에 관심이 많습니다
-💻  현재는 풀스택 웹 개발(Frontend ~ Backend)을 메인으로 하고 있습니다
-🧑‍🤝‍🧑  다수의 프로젝트에서 팀장을 맡아 시스템 설계·통합을 담당했습니다
-⚡  관심 분야 :  ROS · ESP32 · 제어 시스템 · 실시간 동기화 · AI 활용 개발
-```
+<div align="center">
+
+### 🎓 단국대학교 학부생&nbsp;&nbsp;·&nbsp;&nbsp;🔬 DGIST SURG Lab 연구 인턴&nbsp;&nbsp;·&nbsp;&nbsp;🤖 Robotics에 관심&nbsp;&nbsp;·&nbsp;&nbsp;💻 Full-Stack Developer
+
+</div>
 
 <br/>
 
@@ -25,17 +24,13 @@
 
 <div align="center">
 
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=joonki1234&show_icons=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=80DEEA&icon_color=80DEEA&text_color=c9d1d9&border_radius=12" /> <img height="168" src="https://github-readme-streak-stats.herokuapp.com/?user=joonki1234&theme=transparent&hide_border=true&background=0D1117&ring=80DEEA&fire=80DEEA&currStreakLabel=80DEEA&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e&border_radius=12" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joonki1234&layout=compact&theme=transparent&hide_border=true&bg_color=0D1117&title_color=80DEEA&text_color=c9d1d9&border_radius=12" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=joonki1234&show_icons=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=80DEEA&icon_color=80DEEA&text_color=c9d1d9&border_radius=12" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joonki1234&layout=compact&theme=transparent&hide_border=true&bg_color=0D1117&title_color=80DEEA&text_color=c9d1d9&border_radius=12" />
 
 </div>
 
 <br/>
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack&nbsp;&nbsp;<img src="assets/robot.gif" width="28" valign="middle" />
 
 **Languages**
 
@@ -59,7 +54,7 @@
 
 <br/>
 
-## 🚀 Featured Projects
+## 🚀 Featured Projects&nbsp;&nbsp;<img src="assets/robot.gif" width="28" valign="middle" />
 
 ### 🌊 EST AI Challengers — 해양 ESG 금융 서비스
 **탄소 배출 기반 지속가능성 지표 설계 · 팀장 · 기획/통합**
@@ -127,7 +122,7 @@
 
 <br/>
 
-## 🏆 Awards & Recognition
+## 🏆 Awards & Recognition&nbsp;&nbsp;<img src="assets/star.gif" width="26" valign="middle" />
 
 | 시기 | 내용 |
 |:---:|:---|
@@ -140,6 +135,8 @@
 <br/>
 
 <div align="center">
+
+<img src="assets/heart.gif" width="36" alt="pixel heart" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Nanum+Myeongjo&weight=700&size=30&duration=3000&pause=1500&color=80DEEA&background=0D1117&center=true&vCenter=true&width=320&height=80&lines=%EA%B0%90%EC%82%AC%ED%95%A9%EB%8B%88%EB%8B%A4." alt="감사합니다." />
 
