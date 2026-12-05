@@ -10,14 +10,10 @@
 
 ## 👨‍💻 About Me
 
-```text
-🎓  Dankook University — B.S. Computer Science (current)
-🔬  DGIST SURG Lab — Research Intern
-🤖  Interest: Robotics (Control · Embedded Systems)
-💻  Full-Stack Developer (Frontend ~ Backend)
-🧑‍🤝‍🧑  Team Lead on multiple projects — system design & integration
-⚡  Core stack: ROS · ESP32 · Control Systems · Real-time Sync · AI-assisted Development
-```
+- 🎓&nbsp;&nbsp;Dankook University — B.S. Computer Science (current)
+- 🔬&nbsp;&nbsp;DGIST, Dept. of Robotics & Mechatronics Engineering (SURG Lab) — Research Intern
+- 🤖&nbsp;&nbsp;Interest: Robotics (Control · Embedded Systems)
+- 💻&nbsp;&nbsp;Full-Stack Developer (Frontend ~ Backend)
 
 <br/>
 
