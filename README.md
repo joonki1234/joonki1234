@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Nanum+Myeongjo&weight=700&size=30&duration=3000&pause=1500&color=80DEEA&background=0D1117&center=true&vCenter=true&width=420&height=80&lines=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.+%EA%B9%80%EC%A4%80%EA%B8%B0%EC%9E%85%EB%8B%88%EB%8B%A4." alt="안녕하세요. 김준기입니다." />
 
-### 🤖 Robotics Enthusiast&nbsp;&nbsp;·&nbsp;&nbsp;💻 Full-Stack Developer&nbsp;&nbsp;·&nbsp;&nbsp;🚀 Team Lead
+### Robotics Enthusiast&nbsp;&nbsp;·&nbsp;&nbsp;Full-Stack Developer&nbsp;&nbsp;·&nbsp;&nbsp;Team Lead
 
 <img src="assets/robot.gif" width="90" alt="pixel robot mascot" />
 
@@ -10,27 +10,17 @@
 
 <br/>
 
-## 👨‍💻 About Me&nbsp;&nbsp;<img src="assets/robot.gif" width="28" valign="middle" />
+## About Me&nbsp;&nbsp;<img src="assets/robot.gif" width="28" valign="middle" />
 
 <div align="center">
 
-### 🎓 단국대학교 학부생&nbsp;&nbsp;·&nbsp;&nbsp;🔬 DGIST SURG Lab 연구 인턴&nbsp;&nbsp;·&nbsp;&nbsp;🤖 Robotics에 관심&nbsp;&nbsp;·&nbsp;&nbsp;💻 Full-Stack Developer
+### 단국대학교 학부생&nbsp;&nbsp;·&nbsp;&nbsp;DGIST SURG Lab 연구 인턴&nbsp;&nbsp;·&nbsp;&nbsp;Robotics에 관심&nbsp;&nbsp;·&nbsp;&nbsp;Full-Stack Developer
 
 </div>
 
 <br/>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=joonki1234&show_icons=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=80DEEA&icon_color=80DEEA&text_color=c9d1d9&border_radius=12" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joonki1234&layout=compact&theme=transparent&hide_border=true&bg_color=0D1117&title_color=80DEEA&text_color=c9d1d9&border_radius=12" />
-
-</div>
-
-<br/>
-
-## 🛠️ Tech Stack&nbsp;&nbsp;<img src="assets/robot.gif" width="28" valign="middle" />
+## Tech Stack&nbsp;&nbsp;<img src="assets/robot.gif" width="28" valign="middle" />
 
 **Languages**
 
@@ -54,20 +44,20 @@
 
 <br/>
 
-## 🚀 Featured Projects&nbsp;&nbsp;<img src="assets/robot.gif" width="28" valign="middle" />
+## Featured Projects&nbsp;&nbsp;<img src="assets/robot.gif" width="28" valign="middle" />
 
-### 🌊 EST AI Challengers — 해양 ESG 금융 서비스
+### EST AI Challengers — 해양 ESG 금융 서비스
 **탄소 배출 기반 지속가능성 지표 설계 · 팀장 · 기획/통합**
 `Data-driven` `ESG` `FinTech`
 
 - 어선 조업 데이터를 분석해 탄소 배출 기반 지속가능성 점수를 설계하고, 이를 대출 금리와 연동하는 금융 서비스 모델로 기획
 - 팀장 겸 기획자로서 요구사항 정의 → 지표 설계 → 팀원 역할 분담 → 최종 통합까지 프로젝트 전 과정을 리드
-- 🥉 온라인 아이디어톤 **3위 (우수상)** · 🥈 오프라인(제주) 해커톤 **2위 (최우수상)**
+- 온라인 아이디어톤 **3위 (우수상)** · 오프라인(제주) 해커톤 **2위 (최우수상)**
 - 참가자 200명+ 중 **최우수 수료생**으로 선발되어 인턴십을 제안받음
 
 ---
 
-### 🕹️ AI 가상융합(XR) 경진대회 `최종 3위`
+### AI 가상융합(XR) 경진대회 `최종 3위`
 **8인 동시 접속 협동 VR 게임 개발 · 팀장 · 실시간 동기화 설계**
 `Unity` `C#` `Photon` `AI 코딩 보조 도구`
 
@@ -76,7 +66,7 @@
 
 ---
 
-### 🚗 2027 전국 대학생 자작 미래자동차 경진대회 `참여`
+### 2027 전국 대학생 자작 미래자동차 경진대회 `참여`
 **원격 조종 소형 전기차 프로젝트 참여 · 팀장**
 `ESP32` `임베디드 제어`
 
@@ -84,7 +74,7 @@
 
 ---
 
-### 🤟 실시간 수어 및 표정 번역 서비스
+### 실시간 수어 및 표정 번역 서비스
 **컴퓨터 비전 기반 실시간 인식 서비스 · 개발 참여**
 `Computer Vision` `영상 인식`
 
@@ -94,7 +84,7 @@
 
 ---
 
-### 👵 창의적 SW AI 설계 경진대회 `우수상`
+### 창의적 SW AI 설계 경진대회 `우수상`
 **고령층 스마트폰 UX 최적화 애플리케이션 · 팀장**
 `UX/UI` `Accessibility`
 
@@ -104,7 +94,7 @@
 
 ---
 
-### 🎮 2D RPG 게임 제작 및 배포
+### 2D RPG 게임 제작 및 배포
 **Unity 기반 2D RPG 게임 개발 · 스터디 프로젝트**
 `Unity` `Game Dev`
 
@@ -114,15 +104,15 @@
 
 <br/>
 
-#### 📚 그 외 활동 이력
+#### 그 외 활동 이력
 
-- 🏁 **AI ROOKIE 대회** — 참여
-- 🌐 **ICAC 2026** — 참여
-- 📊 **인공지능 데이터 활용대회** — 참여
+- **AI ROOKIE 대회** — 참여
+- **ICAC 2026** — 참여
+- **인공지능 데이터 활용대회** — 참여
 
 <br/>
 
-## 🏆 Awards & Recognition&nbsp;&nbsp;<img src="assets/star.gif" width="26" valign="middle" />
+## Awards & Recognition&nbsp;&nbsp;<img src="assets/star.gif" width="26" valign="middle" />
 
 | 시기 | 내용 |
 |:---:|:---|
